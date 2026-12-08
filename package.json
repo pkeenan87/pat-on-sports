@@ -17,7 +17,8 @@
     "new-post": "tsx scripts/gdoc-to-post.ts",
     "upload-audio": "dotenv -e .env.local -- tsx scripts/upload-audio.ts",
     "db:generate": "drizzle-kit generate",
-    "db:migrate": "dotenv -e .env.local -- drizzle-kit migrate"
+    "db:migrate": "dotenv -e .env.local -- drizzle-kit migrate",
+    "postinstall": "node scripts/patch-node-pre-gyp-tar8.cjs"
   },
   "dependencies": {
     "@astrojs/check": "^0.9.10",
@@ -66,6 +67,7 @@
       "picomatch": "2.3.2"
     },
     "browserslist": "4.28.9",
+    "cross-spawn": "7.1.2",
     "esbuild": "0.28.2",
     "fast-uri": "3.1.9",
     "js-yaml": "4.3.2",
@@ -74,6 +76,7 @@
     "postcss-selector-parser": "7.1.6",
     "qs": "6.16.0",
     "sharp": "0.35.5",
+    "tar": "8.1.5",
     "ws": "8.21.3",
     "zod": "^4.6.6"
   }
